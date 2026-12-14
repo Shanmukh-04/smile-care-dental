@@ -60,7 +60,14 @@ flowchart LR
 
 ## Run locally
 
-Needs Python 3.10 or newer. In this folder:
+Needs Git and Python 3.10 or newer.
+
+```bash
+git clone https://github.com/Shanmukh-04/smile-care-dental.git
+cd smile-care-dental
+```
+
+Then, in that folder:
 
 Windows (PowerShell):
 
