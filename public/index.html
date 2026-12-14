@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smile Care Dental | Dentist &amp; Online Appointment</title>
+  <meta name="description" content="Smile Care Dental: services, prices, timings, doctors and online appointment requests.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%230f766e'/%3E%3Cpath d='M6 10q6 9 12 0' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <p id="sample-banner" class="sample-banner" hidden>Demo site: the doctors, prices and contact details are sample data.</p>
+
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path d="M6 10q6 9 12 0"/></svg>
+      Smile Care Dental
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#timings">Timings</a>
+      <a class="button small" href="#book">Book</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Healthy smiles start here</h1>
+      <p>Gentle, modern dentistry for the whole family. Ask our assistant anything, or request a visit in under a minute.</p>
+      <div class="actions">
+        <a class="button" href="#book">Book appointment</a>
+        <button class="button ghost" type="button" data-open-chat>Ask a question</button>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Services &amp; prices</h2>
+      <p class="muted">Final cost depends on your examination.</p>
+      <div id="service-list" class="cards"></div>
+    </section>
+
+    <section id="doctors">
+      <h2>Our doctors</h2>
+      <div id="doctor-list" class="cards"></div>
+    </section>
+
+    <section id="timings" class="split">
+      <div>
+        <h2>Timings</h2>
+        <table><tbody id="hours-table"></tbody></table>
+      </div>
+      <div>
+        <h2>Visit us</h2>
+        <p id="address"></p>
+        <p><a id="phone-link"></a></p>
+        <p><a id="email-link"></a></p>
+      </div>
+    </section>
+
+    <section id="book">
+      <h2>Book an appointment</h2>
+      <p class="muted">We will contact you to confirm the time.</p>
+      <form id="booking-form" novalidate>
+        <label>Name
+          <input name="name" type="text" autocomplete="name" maxlength="80" required>
+          <span class="error" data-error="name"></span>
+        </label>
+        <label>Phone
+          <input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" required>
+          <span class="error" data-error="phone"></span>
+        </label>
+        <label>Preferred date
+          <input name="date" type="date" required>
+          <span class="error" data-error="date"></span>
+        </label>
+        <label>Service (optional)
+          <select name="service"><option value="">Not sure yet</option></select>
+          <span class="error" data-error="service"></span>
+        </label>
+        <button class="button" type="submit">Request appointment</button>
+        <div id="booking-status" role="status"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; Smile Care Dental</footer>
+
+  <div class="floating">
+    <a id="whatsapp-button" class="fab whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.4 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.7-2.2-1-1 1a5 5 0 0 1-2.6-2.6l1-1-1-2.2z"/></svg>
+    </a>
+    <button id="chat-toggle" class="fab chat" type="button" aria-label="Open chat" aria-expanded="false" aria-controls="chat">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+    </button>
+  </div>
+
+  <section id="chat" class="chat-window" role="dialog" aria-label="Smile Care assistant" hidden>
+    <div class="chat-head">
+      <div><strong>Smile Care Assistant</strong><small>Services, timings, prices, doctors</small></div>
+      <button id="chat-close" type="button" aria-label="Close chat">&times;</button>
+    </div>
+    <div id="chat-log" class="chat-log" aria-live="polite"></div>
+    <div id="chat-chips" class="chips">
+      <button type="button">What are your timings?</button>
+      <button type="button">Price list</button>
+      <button type="button">Who are the doctors?</button>
+      <button type="button">What services do you offer?</button>
+    </div>
+    <form id="chat-form">
+      <input id="chat-input" type="text" maxlength="500" placeholder="Type your question" autocomplete="off" aria-label="Your question">
+      <button class="button small" type="submit">Send</button>
+    </form>
+  </section>
+
+  <script src="/script.js"></script>
+</body>
+</html>

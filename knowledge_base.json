@@ -1,0 +1,147 @@
+{
+  "sample_data": true,
+  "clinic": {
+    "name": "Smile Care Dental",
+    "tagline": "Gentle, modern dentistry for the whole family",
+    "address": "12 Sample Street, Your City - 000000",
+    "phone": "+91 00000 00000",
+    "email": "hello@smilecaredental.example",
+    "whatsapp_number": "910000000000",
+    "currency_symbol": "₹",
+    "utc_offset_minutes": 330
+  },
+  "hours": {
+    "monday": "9:00 AM - 7:00 PM",
+    "tuesday": "9:00 AM - 7:00 PM",
+    "wednesday": "9:00 AM - 7:00 PM",
+    "thursday": "9:00 AM - 7:00 PM",
+    "friday": "9:00 AM - 7:00 PM",
+    "saturday": "9:00 AM - 5:00 PM",
+    "sunday": "Closed"
+  },
+  "services": [
+    {
+      "name": "Consultation & Check-up",
+      "keywords": ["consultation", "consult", "check-up", "checkup", "check up", "examination"],
+      "price": "₹300",
+      "duration": "20 minutes",
+      "description": "Full mouth examination and a treatment plan."
+    },
+    {
+      "name": "Teeth Cleaning (Scaling)",
+      "keywords": ["cleaning", "clean", "scaling", "polishing", "tartar"],
+      "price": "₹800 - ₹1,500",
+      "duration": "30-45 minutes",
+      "description": "Removes plaque, tartar and surface stains."
+    },
+    {
+      "name": "Tooth-Coloured Filling",
+      "keywords": ["filling", "fillings", "cavity", "cavities"],
+      "price": "₹1,000 - ₹2,500 per tooth",
+      "duration": "30-45 minutes",
+      "description": "Repairs cavities with a composite that matches your tooth."
+    },
+    {
+      "name": "Root Canal Treatment",
+      "keywords": ["root canal", "rct"],
+      "price": "₹3,500 - ₹7,000 per tooth",
+      "duration": "1-2 visits",
+      "description": "Treats an infected tooth pulp so the tooth can be kept."
+    },
+    {
+      "name": "Tooth Extraction",
+      "keywords": ["extraction", "extract", "removal", "remove", "wisdom tooth", "wisdom teeth"],
+      "price": "₹800 - ₹5,000",
+      "duration": "30-60 minutes",
+      "description": "Simple and surgical removal, including wisdom teeth."
+    },
+    {
+      "name": "Crowns & Bridges",
+      "keywords": ["crown", "crowns", "bridge", "bridges", "cap"],
+      "price": "₹4,000 - ₹12,000 per unit",
+      "duration": "2 visits",
+      "description": "Restores damaged teeth or replaces missing ones."
+    },
+    {
+      "name": "Teeth Whitening",
+      "keywords": ["whitening", "whiten", "bleaching"],
+      "price": "₹6,000 - ₹10,000",
+      "duration": "60 minutes",
+      "description": "In-clinic whitening for a brighter smile."
+    },
+    {
+      "name": "Braces & Aligners",
+      "keywords": ["braces", "aligner", "aligners", "orthodontic", "invisalign", "crooked"],
+      "price": "Braces from ₹30,000; aligners from ₹60,000",
+      "duration": "12-24 months",
+      "description": "Straightens teeth and corrects the bite."
+    },
+    {
+      "name": "Dental Implants",
+      "keywords": ["implant", "implants", "missing tooth"],
+      "price": "From ₹25,000 per implant",
+      "duration": "Multiple visits over 3-6 months",
+      "description": "A permanent replacement for a missing tooth."
+    },
+    {
+      "name": "Children's Dentistry",
+      "keywords": ["child", "children", "kid", "kids", "paediatric", "pediatric", "baby"],
+      "price": "Consultation ₹300; treatment priced by procedure",
+      "duration": "Varies",
+      "description": "Friendly care for children, including fluoride and sealants."
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Ananya Rao",
+      "role": "Chief Dentist",
+      "qualification": "BDS, MDS (Conservative Dentistry & Endodontics)",
+      "speciality": "Root canals and restorations",
+      "keywords": ["ananya", "rao", "endodontist"],
+      "days": "Monday to Saturday"
+    },
+    {
+      "name": "Dr. Rahul Mehta",
+      "role": "Orthodontist",
+      "qualification": "BDS, MDS (Orthodontics)",
+      "speciality": "Braces and aligners",
+      "keywords": ["rahul", "mehta", "orthodontist"],
+      "days": "Tuesday, Thursday and Saturday"
+    },
+    {
+      "name": "Dr. Sara Thomas",
+      "role": "Paediatric Dentist",
+      "qualification": "BDS, MDS (Paediatric Dentistry)",
+      "speciality": "Children's dentistry",
+      "keywords": ["sara", "thomas", "pedodontist"],
+      "days": "Monday, Wednesday and Friday"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What payment methods do you accept?",
+      "keywords": ["payment", "pay", "upi", "credit card", "debit card", "cash", "emi"],
+      "answer": "We accept cash, UPI, and debit and credit cards."
+    },
+    {
+      "question": "Do you accept insurance?",
+      "keywords": ["insurance", "insured", "cashless"],
+      "answer": "We do not offer cashless insurance. We can give you an itemised bill to claim reimbursement from your insurer."
+    },
+    {
+      "question": "Is parking available?",
+      "keywords": ["parking", "park"],
+      "answer": "Free parking for two-wheelers and cars is available in front of the clinic."
+    },
+    {
+      "question": "Do you take walk-ins?",
+      "keywords": ["walk-in", "walk in", "walkin", "without appointment"],
+      "answer": "Walk-ins are welcome, but patients with appointments are seen first."
+    },
+    {
+      "question": "What should I do in a dental emergency?",
+      "keywords": ["emergency", "urgent", "pain", "toothache", "ache", "hurts", "hurting", "bleeding", "swelling", "swollen", "broken", "knocked"],
+      "answer": "Please call the clinic right away. During working hours we try to see emergencies the same day. If you have heavy bleeding that won't stop, facial swelling with fever, or trouble breathing or swallowing, go to the nearest hospital immediately."
+    }
+  ]
+}
